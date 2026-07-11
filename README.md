@@ -38,7 +38,7 @@ This project demonstrates:
 
 ## 🤖 Machine Learning Model
 
-- Logistic Regression
+- Multimomial Naive Bayes
 
 **Model Accuracy:** **77.65%**
 
